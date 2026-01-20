@@ -25,6 +25,19 @@ This documentation provides best practices and patterns for building privacy-pre
 | [Unit Tests](./aztec/contracts/testing/01-unit-tests.md) | Test patterns and examples |
 | [Test Utilities](./aztec/contracts/testing/02-test-utilities.md) | Helpers and assertions |
 
+### Frontend Integration
+
+| Section | Description |
+|---------|-------------|
+| [Frontend Overview](./aztec/frontend/index.md) | Getting started with Aztec frontend |
+| [Architecture](./aztec/frontend/01-architecture.md) | Layered architecture and design patterns |
+| [Wallet Setup](./aztec/frontend/02-wallet-setup.md) | EmbeddedWallet, PXE, account creation |
+| [Contract Interaction](./aztec/frontend/03-contract-interaction.md) | Calling contracts from frontend |
+| [AuthWit Frontend](./aztec/frontend/04-authwit-frontend.md) | Authorization witnesses in UI |
+| [State Management](./aztec/frontend/05-state-management.md) | React context, hooks, state patterns |
+| [PXE Management](./aztec/frontend/06-pxe-management.md) | Operation queue, sync handling |
+| [Types & Utilities](./aztec/frontend/07-types-utilities.md) | Type definitions, crypto helpers |
+
 ---
 
 ## Architecture Overview
@@ -70,8 +83,16 @@ This documentation provides best practices and patterns for building privacy-pre
 
 ## Getting Started
 
+### Smart Contracts
 1. Start with [Project Structure](./aztec/contracts/01-project-structure.md) to understand how contracts are organized
 2. Learn [Data Types](./aztec/contracts/02-data-types.md) specific to Aztec
 3. Understand [Storage & State](./aztec/contracts/03-storage-state.md) for public/private management
 4. Master [Functions](./aztec/contracts/04-functions.md) patterns and decorators
 5. Review [Testing](./aztec/contracts/testing/index.md) best practices
+
+### Frontend
+1. Understand the [Architecture](./aztec/frontend/01-architecture.md) and design patterns
+2. Set up [Wallet](./aztec/frontend/02-wallet-setup.md) with EmbeddedWallet and PXE
+3. Learn [Contract Interaction](./aztec/frontend/03-contract-interaction.md) patterns
+4. Master [AuthWit](./aztec/frontend/04-authwit-frontend.md) for authorization flows
+5. Implement [State Management](./aztec/frontend/05-state-management.md) with React hooks
